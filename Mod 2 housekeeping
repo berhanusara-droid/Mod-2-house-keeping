@@ -1,0 +1,11 @@
+string name
+string EOFNAME = "ZZZZ"
+
+num bathrooms
+num otherRooms
+
+num BASE = 40
+num BATH_RATE = 15
+num ROOM_RATE = 10
+
+num charge
